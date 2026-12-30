@@ -36,8 +36,3 @@ Additional features such as progress tracking and advanced course management can
 4. Conclusion
 
 The MVP provides basic online learning functionality and allows users to provide feedback for future improvements. It helps launch the learning platform with essential features in the first release.
-## Conclusion
-
-The MVP provides basic online learning
-functionality and allows users to provide
-feedback for future improvements.
