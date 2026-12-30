@@ -1,43 +1,42 @@
 
-# Step 3: Sprint and Release Planning
+Step 3: Sprint and Release Planning
 
-## Project: Online Learning Management System
+Project: Online Learning Management System
 
 Sprint Duration: 2 Weeks
 
 Total Number of Sprints: 2
 
-## Sprint 1 (Week 1 - Week 2)
+Sprint 1 (Week 1 – Week 2)
 
-Features:
-1. Student Registration
-2. Student Login
-3. View Available Courses
+Planned Features:
 
-Milestone:
-Basic student platform completed.
+Student Registration
+Student Login
+View Available Courses
 
-## Sprint 2 (Week 3 - Week 4)
+Milestone: Basic student platform completed.
 
-Features:
-1. Course Enrollment
-2. Access Study Materials
-3. Instructor Uploads Materials
-4. Testing and Bug Fixing
+Sprint 2 (Week 3 – Week 4)
 
-Milestone:
-MVP ready for initial release.
+Planned Features:
 
-## Release Strategy
+Course Enrollment
+Access Study Materials
+Instructor Uploads Materials
+Testing and Bug Fixing
 
-The project will be developed in two
-sprints, each lasting two weeks.
+Milestone: MVP ready for initial release.
 
-Sprint 1 focuses on basic student
-functionality.
+Release Strategy
 
-Sprint 2 focuses on learning features,
-testing and preparing the first release.
+The project will be developed in two sprints, each lasting two weeks.
+
+Sprint 1 focuses on basic student functionality.
+Sprint 2 focuses on learning features, testing and preparing the first release.
+Conclusion
+
+Sprint planning divides the project into smaller tasks and helps the development team deliver features systematically. It ensures better project management and timely product delivery.
 
 ## Conclusion
 
