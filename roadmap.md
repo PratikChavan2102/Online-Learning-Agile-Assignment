@@ -1,4 +1,3 @@
-
 Step 5: Project Roadmap
 Project: Online Learning Management System
 1. Introduction
@@ -32,8 +31,3 @@ The first version of the Online Learning Management System will be released afte
 5. Conclusion
 
 The roadmap helps the development team track project progress, manage activities and complete important milestones on time.
-## Conclusion
-
-The roadmap helps the development team
-track project progress and complete
-important milestones on time.
